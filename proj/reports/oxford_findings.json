@@ -1,0 +1,146 @@
+{
+  "quarterly": {
+    "as_published": {
+      "referred": 3129,
+      "set_quit_date": 1876,
+      "quit": 1082,
+      "quit_rate": 57.7
+    },
+    "excluding_q2": {
+      "referred": 2413,
+      "set_quit_date": 1466,
+      "quit": 834,
+      "quit_rate": 56.9
+    },
+    "q_rates": [
+      60.5,
+      60.5,
+      59.6,
+      53.1
+    ],
+    "q4_referral_vs_q3_pct": 37.0,
+    "q4_vs_q1q3_p": 0.008225257006545379
+  },
+  "benchmarks": {
+    "Oxfordshire": {
+      "n_areas": 1,
+      "total_referred": 3129.0,
+      "set_quit_date": 1876.0,
+      "quit": 1082.0,
+      "quit_rate_pct": 57.7,
+      "conversion_pct": 60.0,
+      "co_validation_pct": 16.5,
+      "cost_per_quitter": 1044.6,
+      "spend_vs_allocation_pct": 98.0
+    },
+    "Bordering authorities (8)": {
+      "n_areas": 8,
+      "total_referred": 16722.0,
+      "set_quit_date": 11870.0,
+      "quit": 6309.0,
+      "quit_rate_pct": 53.2,
+      "conversion_pct": 71.0,
+      "co_validation_pct": 26.4,
+      "cost_per_quitter": 736.9,
+      "spend_vs_allocation_pct": 103.5
+    },
+    "South East (19)": {
+      "n_areas": 19,
+      "total_referred": 60095.0,
+      "set_quit_date": 40726.0,
+      "quit": 21349.0,
+      "quit_rate_pct": 52.4,
+      "conversion_pct": 67.8,
+      "co_validation_pct": 29.7,
+      "cost_per_quitter": 798.2,
+      "spend_vs_allocation_pct": 100.3
+    },
+    "England (153)": {
+      "n_areas": 153,
+      "total_referred": 404953.0,
+      "set_quit_date": 265502.0,
+      "quit": 141062.0,
+      "quit_rate_pct": 53.1,
+      "conversion_pct": 65.6,
+      "co_validation_pct": 22.6,
+      "cost_per_quitter": 804.3,
+      "spend_vs_allocation_pct": 107.6
+    }
+  },
+  "ranks": {
+    "quit_rate_england": [
+      41,
+      152
+    ],
+    "quit_rate_south_east": [
+      7,
+      19
+    ],
+    "quit_rate_bordering": [
+      4,
+      9
+    ],
+    "cost_per_quitter_cheapest_first_england": [
+      98,
+      147
+    ],
+    "funnel": {
+      "z": 0.79,
+      "flag": "Within limits"
+    }
+  },
+  "segments": {
+    "unemployed_vs_managerial_oxon": [
+      46.4,
+      66.7
+    ],
+    "unemployed_vs_managerial_england": [
+      47.8,
+      56.2
+    ],
+    "routine_manual_oxon": 68.7,
+    "telephone_vs_one_to_one_oxon": [
+      61.7,
+      45.9
+    ],
+    "single_nrt_oxon": 65.0,
+    "combo_nrt_oxon": 65.0,
+    "varenicline_oxon": 59.7,
+    "no_medication_oxon": [
+      8.7,
+      127
+    ],
+    "not_stated_share_of_quit_dates_pct": {
+      "ethnicity": 6.2
+    },
+    "sex": {
+      "Male": 57.9,
+      "Female": 57.6
+    },
+    "sex_england": {
+      "Male": 54.6,
+      "Female": 51.8
+    },
+    "community_share_of_oxon_quit_dates_pct": 84.9,
+    "telephone_share_pct": 64.8,
+    "telephone_share_england_pct": 45.3
+  },
+  "sensitivity": {
+    "excl_ethnicity_not_stated_rate": 61.3,
+    "ethnicity_not_stated_n": 117,
+    "ethnicity_not_stated_quit": 3,
+    "gap_unemployed_vs_managerial_pp": {
+      "oxfordshire": 20.3,
+      "england": 8.4
+    }
+  },
+  "finance": {
+    "allocation": 1152929.0,
+    "spend_total": 1130262.0,
+    "delivery_pct": 70.5,
+    "aids_pct": 19.3,
+    "other_pct": 10.2,
+    "cost_per_quitter": 1045.0,
+    "co_validation_pct": 16.5
+  }
+}

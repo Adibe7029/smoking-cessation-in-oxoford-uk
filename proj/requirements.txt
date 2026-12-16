@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy
+scipy
+statsmodels
+matplotlib
+openpyxl
+sqlalchemy>=2.0
+pymysql
+tabulate

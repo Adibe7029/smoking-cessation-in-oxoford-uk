@@ -1,0 +1,206 @@
+// =====================================================================
+// measures.dax  -  SMOKING CESSATION IN OXFORD, UK  (Oxfordshire = the publication's geography for Oxford)
+// Create a blank table called _Measures (Home > Enter data > name it _Measures > Load), then add each
+// measure below with Modeling > New measure.  Put them in display folders shown in the "// FOLDER:" lines.
+//
+// MODEL RULES the measures rely on (fact_outcomes mixes geographies and breakdowns):
+//   1. Geography : sum LA rows only (dim_geography[org_type] = "LA"); they reconcile exactly to national.
+//   2. Category  : if no category is on the visual/slicer, use Age band = "All ages" (otherwise you triple count).
+//   3. Sex       : default "All persons" unless a sex is on the visual/slicer.
+// STATUS: written against the model in README_PowerBI.md. Not executed in Power BI Desktop here - every
+// measure has an expected value in the README (section 4) so you can verify it as you build.
+// =====================================================================
+
+// ===================== FOLDER: 1 Base =====================
+Set Quit Date =
+VAR _base =
+    IF (
+        ISFILTERED ( dim_category[category_type] ) || ISFILTERED ( dim_category[category] ),
+        CALCULATE ( SUM ( fact_outcomes[set_quit_date] ), dim_geography[org_type] = "LA" ),
+        CALCULATE ( SUM ( fact_outcomes[set_quit_date] ), dim_geography[org_type] = "LA",
+                    dim_category[category_type] = "Age band", dim_category[category] = "All ages" )
+    )
+RETURN
+    IF ( ISFILTERED ( fact_outcomes[sex] ), _base, CALCULATE ( _base, fact_outcomes[sex] = "All persons" ) )
+
+Quitters =
+VAR _base =
+    IF (
+        ISFILTERED ( dim_category[category_type] ) || ISFILTERED ( dim_category[category] ),
+        CALCULATE ( SUM ( fact_outcomes[quit] ), dim_geography[org_type] = "LA" ),
+        CALCULATE ( SUM ( fact_outcomes[quit] ), dim_geography[org_type] = "LA",
+                    dim_category[category_type] = "Age band", dim_category[category] = "All ages" )
+    )
+RETURN
+    IF ( ISFILTERED ( fact_outcomes[sex] ), _base, CALCULATE ( _base, fact_outcomes[sex] = "All persons" ) )
+
+// Referrals, not-quit and CO counts are published only for the Age band breakdown -> hard-filtered
+Referred =
+CALCULATE ( SUM ( fact_outcomes[total_referred] ), dim_geography[org_type] = "LA",
+            dim_category[category_type] = "Age band", dim_category[category] = "All ages", fact_outcomes[sex] = "All persons" )
+
+CO Verified Quitters =
+CALCULATE ( SUM ( fact_outcomes[quit_co] ), dim_geography[org_type] = "LA",
+            dim_category[category_type] = "Age band", dim_category[category] = "All ages", fact_outcomes[sex] = "All persons" )
+
+Quitters (age-band basis) =
+CALCULATE ( SUM ( fact_outcomes[quit] ), dim_geography[org_type] = "LA",
+            dim_category[category_type] = "Age band", dim_category[category] = "All ages", fact_outcomes[sex] = "All persons" )
+
+// ===================== FOLDER: 2 Rates =====================
+Quit Rate = DIVIDE ( [Quitters], [Set Quit Date] )
+Conversion Rate = DIVIDE ( [Set Quit Date], [Referred] )
+CO Validation Rate = DIVIDE ( [CO Verified Quitters], [Quitters (age-band basis)] )
+
+// ===================== FOLDER: 3 Benchmarks (pooled, NOT averages of averages) =====================
+// Each ignores geography slicers so a bar for "Oxfordshire" can sit next to the benchmarks.
+Oxfordshire Quit Rate =
+CALCULATE ( [Quit Rate], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )
+
+Bordering Authorities Quit Rate =
+CALCULATE ( [Quit Rate], ALL ( dim_geography ), dim_geography[peer_group] = "Bordering authority" )
+
+South East Quit Rate =
+CALCULATE ( [Quit Rate], ALL ( dim_geography ), dim_geography[region_name] = "South East" )
+
+England Quit Rate =
+CALCULATE ( [Quit Rate], ALL ( dim_geography ) )
+
+// NOTE: [Oxfordshire Quit Rate] and [England Quit Rate] only clear geography, so they KEEP any segment on the
+// visual (category, sex, quarter). That is exactly what 'Oxfordshire vs England, same segment' needs.
+
+Oxfordshire Set Quit Date =
+CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )     // use as the n>=50 visual filter
+
+Oxfordshire Quitters =
+CALCULATE ( [Quitters], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )
+
+Oxfordshire vs England (pp) = ( [Oxfordshire Quit Rate] - [England Quit Rate] ) * 100
+Oxfordshire vs Bordering (pp) = ( [Oxfordshire Quit Rate] - [Bordering Authorities Quit Rate] ) * 100
+
+// ===================== FOLDER: 4 Rank =====================
+// Rank among England's LAs that have at least one quit date set (expected: Oxfordshire = 41 of 152)
+Quit Rate Rank (England) =
+VAR _las =
+    CALCULATETABLE (
+        FILTER ( ADDCOLUMNS ( VALUES ( dim_geography[org_name] ), "@rate", [Quit Rate], "@n", [Set Quit Date] ), [@n] > 0 ),
+        ALL ( dim_geography ), dim_geography[org_type] = "LA" )
+RETURN IF ( HASONEVALUE ( dim_geography[org_name] ), RANKX ( _las, [@rate], [Quit Rate], DESC, Skip ) )
+
+Areas Ranked (England) =
+COUNTROWS (
+    FILTER (
+        CALCULATETABLE ( VALUES ( dim_geography[org_code] ), ALL ( dim_geography ), dim_geography[org_type] = "LA" ),
+        [Set Quit Date] > 0 ) )
+
+Quit Rate Rank (South East) =
+VAR _las =
+    CALCULATETABLE (
+        FILTER ( ADDCOLUMNS ( VALUES ( dim_geography[org_name] ), "@rate", [Quit Rate], "@n", [Set Quit Date] ), [@n] > 0 ),
+        ALL ( dim_geography ), dim_geography[org_type] = "LA", dim_geography[region_name] = "South East" )
+RETURN IF ( HASONEVALUE ( dim_geography[org_name] ), RANKX ( _las, [@rate], [Quit Rate], DESC, Skip ) )
+
+// ===================== FOLDER: 5 Data basis (the suspect Q2) =====================
+// Disconnected slicer table - Modeling > New table:
+//   Data Basis = DATATABLE ( "Basis", STRING, { { "As published" }, { "Exclude suspect Q2 (Oxfordshire)" } } )
+Exclude Oxon Q2 = SELECTEDVALUE ( 'Data Basis'[Basis], "As published" ) = "Exclude suspect Q2 (Oxfordshire)"
+
+// Oxfordshire headline measures that respect the toggle
+Oxon Set Quit Date (basis) =
+CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire",
+            KEEPFILTERS ( FILTER ( VALUES ( dim_quarter[quarter] ), NOT ( [Exclude Oxon Q2] && dim_quarter[quarter] = 2 ) ) ) )
+
+Oxon Quitters (basis) =
+CALCULATE ( [Quitters], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire",
+            KEEPFILTERS ( FILTER ( VALUES ( dim_quarter[quarter] ), NOT ( [Exclude Oxon Q2] && dim_quarter[quarter] = 2 ) ) ) )
+
+Oxon Quit Rate (basis) = DIVIDE ( [Oxon Quitters (basis)], [Oxon Set Quit Date (basis)] )
+
+// Flags a quarter whose published figures equal Q1's (Oxfordshire Q2 does).
+Q2 Duplicate Flag =
+IF (
+    SELECTEDVALUE ( dim_quarter[quarter] ) = 2
+        && [Referred] = CALCULATE ( [Referred], ALL ( dim_quarter ), dim_quarter[quarter] = 1 )
+        && [Set Quit Date] = CALCULATE ( [Set Quit Date], ALL ( dim_quarter ), dim_quarter[quarter] = 1 )
+        && [Quitters] = CALCULATE ( [Quitters], ALL ( dim_quarter ), dim_quarter[quarter] = 1 ),
+    "Identical to Q1 - probable reporting error", "OK" )
+
+// ===================== FOLDER: 6 Statistics =====================
+Wilson Low =
+VAR n = [Set Quit Date] VAR p = [Quit Rate] VAR z = 1.96
+RETURN IF ( n > 0, DIVIDE ( p + z ^ 2 / ( 2 * n ) - z * SQRT ( p * ( 1 - p ) / n + z ^ 2 / ( 4 * n ^ 2 ) ), 1 + z ^ 2 / n ) )
+
+Wilson High =
+VAR n = [Set Quit Date] VAR p = [Quit Rate] VAR z = 1.96
+RETURN IF ( n > 0, DIVIDE ( p + z ^ 2 / ( 2 * n ) + z * SQRT ( p * ( 1 - p ) / n + z ^ 2 / ( 4 * n ^ 2 ) ), 1 + z ^ 2 / n ) )
+
+// Two-proportion z: Oxfordshire vs the REST of England for the same segment (expected e.g. Routine & manual = 5.8)
+Segment z vs England =
+VAR n1 = CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )
+VAR x1 = CALCULATE ( [Quitters],      ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )
+VAR nE = CALCULATE ( [Set Quit Date], ALL ( dim_geography ) )
+VAR xE = CALCULATE ( [Quitters],      ALL ( dim_geography ) )
+VAR n2 = nE - n1  VAR x2 = xE - x1
+VAR pp = DIVIDE ( xE, nE )
+RETURN IF ( n1 >= 20 && n2 > 0, DIVIDE ( DIVIDE ( x1, n1 ) - DIVIDE ( x2, n2 ), SQRT ( pp * ( 1 - pp ) * ( DIVIDE ( 1, n1 ) + DIVIDE ( 1, n2 ) ) ) ) )
+
+Segment Verdict =
+VAR n1 = CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" )
+VAR z  = [Segment z vs England]
+VAR gap = [Oxfordshire Quit Rate] - [England Quit Rate]
+RETURN SWITCH ( TRUE (), n1 < 50, "Too few to judge (n<50)", ISBLANK ( z ), BLANK (),
+                ABS ( z ) < 1.96, "No clear difference", gap > 0, "Significantly higher", "Significantly lower" )
+
+// Funnel (England-wide). phi calibrated in python/02_england_context.py (Spiegelhalter winsorised z)
+Overdispersion Phi = 24.92
+
+Funnel Z =
+VAR p = [England Quit Rate]
+RETURN DIVIDE ( [Quit Rate] - p, SQRT ( [Overdispersion Phi] * p * ( 1 - p ) / [Set Quit Date] ) )     // Oxfordshire expected 0.79
+
+Funnel Verdict =
+VAR z = [Funnel Z]
+RETURN SWITCH ( TRUE (), ISBLANK ( z ), BLANK (), ABS ( z ) > 3.09, "Outside 99.8% limits", ABS ( z ) > 1.96, "Outside 95% limits", "Within expected range" )
+
+// Calculated table for the limit lines (Modeling > New table)
+FunnelLimits =
+VAR p = CALCULATE ( [Quit Rate], ALL ( dim_geography ), ALL ( dim_quarter ) )
+RETURN ADDCOLUMNS ( GENERATESERIES ( 100, 10000, 100 ), "n", [Value],
+    "Upper 95%",   p + 1.96 * SQRT ( 24.92 * p * ( 1 - p ) / [Value] ), "Lower 95%",   p - 1.96 * SQRT ( 24.92 * p * ( 1 - p ) / [Value] ),
+    "Upper 99.8%", p + 3.09 * SQRT ( 24.92 * p * ( 1 - p ) / [Value] ), "Lower 99.8%", p - 3.09 * SQRT ( 24.92 * p * ( 1 - p ) / [Value] ) )
+
+// ===================== FOLDER: 7 Service mix =====================
+// Share of quit dates by support type / setting. Put category on the axis, geography via the measure.
+Oxfordshire Share of Quit Dates =
+DIVIDE ( CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire" ),
+         CALCULATE ( [Set Quit Date], ALL ( dim_geography ), dim_geography[peer_group] = "Oxfordshire", ALL ( dim_category[category] ) ) )
+
+England Share of Quit Dates =
+DIVIDE ( CALCULATE ( [Set Quit Date], ALL ( dim_geography ) ),
+         CALCULATE ( [Set Quit Date], ALL ( dim_geography ), ALL ( dim_category[category] ) ) )
+
+// ===================== FOLDER: 8 Finance =====================
+Allocation = SUM ( fact_finance[allocation] )
+Total Spend = SUM ( fact_finance[spend_total] )
+Spend vs Allocation = DIVIDE ( [Total Spend], [Allocation] )
+Delivery Share = DIVIDE ( SUM ( fact_finance[spend_delivery] ), [Total Spend] )
+Aids Share     = DIVIDE ( SUM ( fact_finance[spend_aids] ), [Total Spend] )
+Other Share    = DIVIDE ( SUM ( fact_finance[spend_other] ), [Total Spend] )
+
+// Excludes LAs that reported zero spend (6 in England)
+Cost per Quitter =
+VAR _las = FILTER ( VALUES ( dim_geography[org_code] ), CALCULATE ( SUM ( fact_finance[spend_total] ) ) > 0 )
+RETURN DIVIDE ( SUMX ( _las, CALCULATE ( SUM ( fact_finance[spend_total] ) ) ), SUMX ( _las, [Quitters (age-band basis)] ) )
+
+Bordering Cost per Quitter = CALCULATE ( [Cost per Quitter], ALL ( dim_geography ), dim_geography[peer_group] = "Bordering authority" )
+England Cost per Quitter   = CALCULATE ( [Cost per Quitter], ALL ( dim_geography ) )
+
+// ===================== FOLDER: 9 Titles =====================
+Title Oxon Headline =
+"Oxfordshire: " & FORMAT ( [Oxfordshire Quit Rate], "0.0%" ) & " quit rate, "
+    & FORMAT ( [Oxfordshire vs England (pp)], "+0.0;-0.0" ) & " pp vs England"
+
+Title Quarter Chart =
+"Oxfordshire's quit rate fell in Jan-Mar while England's rose"
+
+

@@ -1,0 +1,71 @@
+{
+  "name": "Oxfordshire Portfolio",
+  "dataColors": [
+    "#7A0019",
+    "#005EB8",
+    "#00A499",
+    "#ED8B00",
+    "#768692",
+    "#003087",
+    "#78BE20",
+    "#330072"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#212B32",
+  "tableAccent": "#005EB8",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#003087"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#425563"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#003087"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#003087"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#D8DDE0"
+              }
+            },
+            "radius": 6
+          }
+        ]
+      }
+    }
+  }
+}

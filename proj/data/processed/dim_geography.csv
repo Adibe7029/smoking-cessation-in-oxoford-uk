@@ -1,0 +1,164 @@
+geo_key,org_code,org_name,org_type,region_code,region_name,peer_group
+1,E06000015,Derby,LA,E12000004,East Midlands,Other England
+2,E10000007,Derbyshire,LA,E12000004,East Midlands,Other England
+3,E06000016,Leicester,LA,E12000004,East Midlands,Other England
+4,E10000018,Leicestershire,LA,E12000004,East Midlands,Other England
+5,E10000019,Lincolnshire,LA,E12000004,East Midlands,Other England
+6,E06000061,North Northamptonshire,LA,E12000004,East Midlands,Other England
+7,E06000018,Nottingham,LA,E12000004,East Midlands,Other England
+8,E10000024,Nottinghamshire,LA,E12000004,East Midlands,Other England
+9,E06000017,Rutland,LA,E12000004,East Midlands,Other England
+10,E06000062,West Northamptonshire,LA,E12000004,East Midlands,Bordering authority
+11,E06000055,Bedford,LA,E12000006,East of England,Other England
+12,E10000003,Cambridgeshire,LA,E12000006,East of England,Other England
+13,E06000056,Central Bedfordshire,LA,E12000006,East of England,Other England
+14,E10000012,Essex,LA,E12000006,East of England,Other England
+15,E10000015,Hertfordshire,LA,E12000006,East of England,Other England
+16,E06000032,Luton,LA,E12000006,East of England,Other England
+17,E10000020,Norfolk,LA,E12000006,East of England,Other England
+18,E06000031,Peterborough,LA,E12000006,East of England,Other England
+19,E06000033,Southend-on-Sea,LA,E12000006,East of England,Other England
+20,E10000029,Suffolk,LA,E12000006,East of England,Other England
+21,E06000034,Thurrock,LA,E12000006,East of England,Other England
+22,E09000002,Barking and Dagenham,LA,E12000007,London,Other England
+23,E09000003,Barnet,LA,E12000007,London,Other England
+24,E09000004,Bexley,LA,E12000007,London,Other England
+25,E09000005,Brent,LA,E12000007,London,Other England
+26,E09000006,Bromley,LA,E12000007,London,Other England
+27,E09000007,Camden,LA,E12000007,London,Other England
+28,E09000001,City of London,LA,E12000007,London,Other England
+29,E09000008,Croydon,LA,E12000007,London,Other England
+30,E09000009,Ealing,LA,E12000007,London,Other England
+31,E09000010,Enfield,LA,E12000007,London,Other England
+32,E09000011,Greenwich,LA,E12000007,London,Other England
+33,E09000012,Hackney,LA,E12000007,London,Other England
+34,E09000013,Hammersmith and Fulham,LA,E12000007,London,Other England
+35,E09000014,Haringey,LA,E12000007,London,Other England
+36,E09000015,Harrow,LA,E12000007,London,Other England
+37,E09000016,Havering,LA,E12000007,London,Other England
+38,E09000017,Hillingdon,LA,E12000007,London,Other England
+39,E09000018,Hounslow,LA,E12000007,London,Other England
+40,E09000019,Islington,LA,E12000007,London,Other England
+41,E09000020,Kensington and Chelsea,LA,E12000007,London,Other England
+42,E09000021,Kingston upon Thames,LA,E12000007,London,Other England
+43,E09000022,Lambeth,LA,E12000007,London,Other England
+44,E09000023,Lewisham,LA,E12000007,London,Other England
+45,E09000024,Merton,LA,E12000007,London,Other England
+46,E09000025,Newham,LA,E12000007,London,Other England
+47,E09000026,Redbridge,LA,E12000007,London,Other England
+48,E09000027,Richmond upon Thames,LA,E12000007,London,Other England
+49,E09000028,Southwark,LA,E12000007,London,Other England
+50,E09000029,Sutton,LA,E12000007,London,Other England
+51,E09000030,Tower Hamlets,LA,E12000007,London,Other England
+52,E09000031,Waltham Forest,LA,E12000007,London,Other England
+53,E09000032,Wandsworth,LA,E12000007,London,Other England
+54,E09000033,Westminster,LA,E12000007,London,Other England
+55,E06000047,County Durham,LA,E12000001,North East,Other England
+56,E06000005,Darlington,LA,E12000001,North East,Other England
+57,E08000037,Gateshead,LA,E12000001,North East,Other England
+58,E06000001,Hartlepool,LA,E12000001,North East,Other England
+59,E06000002,Middlesbrough,LA,E12000001,North East,Other England
+60,E08000021,Newcastle upon Tyne,LA,E12000001,North East,Other England
+61,E08000022,North Tyneside,LA,E12000001,North East,Other England
+62,E06000057,Northumberland,LA,E12000001,North East,Other England
+63,E06000003,Redcar and Cleveland,LA,E12000001,North East,Other England
+64,E08000023,South Tyneside,LA,E12000001,North East,Other England
+65,E06000004,Stockton-on-Tees,LA,E12000001,North East,Other England
+66,E08000024,Sunderland,LA,E12000001,North East,Other England
+67,E06000008,Blackburn with Darwen,LA,E12000002,North West,Other England
+68,E06000009,Blackpool,LA,E12000002,North West,Other England
+69,E08000001,Bolton,LA,E12000002,North West,Other England
+70,E08000002,Bury,LA,E12000002,North West,Other England
+71,E06000049,Cheshire East,LA,E12000002,North West,Other England
+72,E06000050,Cheshire West and Chester,LA,E12000002,North West,Other England
+73,E06000063,Cumberland,LA,E12000002,North West,Other England
+74,E06000006,Halton,LA,E12000002,North West,Other England
+75,E08000011,Knowsley,LA,E12000002,North West,Other England
+76,E10000017,Lancashire,LA,E12000002,North West,Other England
+77,E08000012,Liverpool,LA,E12000002,North West,Other England
+78,E08000003,Manchester,LA,E12000002,North West,Other England
+79,E08000004,Oldham,LA,E12000002,North West,Other England
+80,E08000005,Rochdale,LA,E12000002,North West,Other England
+81,E08000006,Salford,LA,E12000002,North West,Other England
+82,E08000014,Sefton,LA,E12000002,North West,Other England
+83,E08000013,St. Helens,LA,E12000002,North West,Other England
+84,E08000007,Stockport,LA,E12000002,North West,Other England
+85,E08000008,Tameside,LA,E12000002,North West,Other England
+86,E08000009,Trafford,LA,E12000002,North West,Other England
+87,E06000007,Warrington,LA,E12000002,North West,Other England
+88,E06000064,Westmorland and Furness,LA,E12000002,North West,Other England
+89,E08000010,Wigan,LA,E12000002,North West,Other England
+90,E08000015,Wirral,LA,E12000002,North West,Other England
+91,E06000036,Bracknell Forest,LA,E12000008,South East,Other South East
+92,E06000043,Brighton and Hove,LA,E12000008,South East,Other South East
+93,E06000060,Buckinghamshire,LA,E12000008,South East,Bordering authority
+94,E10000011,East Sussex,LA,E12000008,South East,Other South East
+95,E10000014,Hampshire,LA,E12000008,South East,Other South East
+96,E06000046,Isle of Wight,LA,E12000008,South East,Other South East
+97,E10000016,Kent,LA,E12000008,South East,Other South East
+98,E06000035,Medway,LA,E12000008,South East,Other South East
+99,E06000042,Milton Keynes,LA,E12000008,South East,Other South East
+100,E10000025,Oxfordshire,LA,E12000008,South East,Oxfordshire
+101,E06000044,Portsmouth,LA,E12000008,South East,Other South East
+102,E06000038,Reading,LA,E12000008,South East,Bordering authority
+103,E06000039,Slough,LA,E12000008,South East,Other South East
+104,E06000045,Southampton,LA,E12000008,South East,Other South East
+105,E10000030,Surrey,LA,E12000008,South East,Other South East
+106,E06000037,West Berkshire,LA,E12000008,South East,Bordering authority
+107,E10000032,West Sussex,LA,E12000008,South East,Other South East
+108,E06000040,Windsor and Maidenhead,LA,E12000008,South East,Other South East
+109,E06000041,Wokingham,LA,E12000008,South East,Bordering authority
+110,E06000022,Bath and North East Somerset,LA,E12000009,South West,Other England
+111,E06000058,"Bournemouth, Christchurch and Poole",LA,E12000009,South West,Other England
+112,E06000023,"Bristol, City of",LA,E12000009,South West,Other England
+113,E06000052,Cornwall,LA,E12000009,South West,Other England
+114,E10000008,Devon,LA,E12000009,South West,Other England
+115,E06000059,Dorset,LA,E12000009,South West,Other England
+116,E10000013,Gloucestershire,LA,E12000009,South West,Bordering authority
+117,E06000053,Isles of Scilly,LA,E12000009,South West,Other England
+118,E06000024,North Somerset,LA,E12000009,South West,Other England
+119,E06000026,Plymouth,LA,E12000009,South West,Other England
+120,E06000066,Somerset,LA,E12000009,South West,Other England
+121,E06000025,South Gloucestershire,LA,E12000009,South West,Other England
+122,E06000030,Swindon,LA,E12000009,South West,Bordering authority
+123,E06000027,Torbay,LA,E12000009,South West,Other England
+124,E06000054,Wiltshire,LA,E12000009,South West,Other England
+125,E08000025,Birmingham,LA,E12000005,West Midlands,Other England
+126,E08000026,Coventry,LA,E12000005,West Midlands,Other England
+127,E08000027,Dudley,LA,E12000005,West Midlands,Other England
+128,E06000019,"Herefordshire, County of",LA,E12000005,West Midlands,Other England
+129,E08000028,Sandwell,LA,E12000005,West Midlands,Other England
+130,E06000051,Shropshire,LA,E12000005,West Midlands,Other England
+131,E08000029,Solihull,LA,E12000005,West Midlands,Other England
+132,E10000028,Staffordshire,LA,E12000005,West Midlands,Other England
+133,E06000021,Stoke-on-Trent,LA,E12000005,West Midlands,Other England
+134,E06000020,Telford and Wrekin,LA,E12000005,West Midlands,Other England
+135,E08000030,Walsall,LA,E12000005,West Midlands,Other England
+136,E10000031,Warwickshire,LA,E12000005,West Midlands,Bordering authority
+137,E08000031,Wolverhampton,LA,E12000005,West Midlands,Other England
+138,E10000034,Worcestershire,LA,E12000005,West Midlands,Other England
+139,E08000038,Barnsley,LA,E12000003,Yorkshire and The Humber,Other England
+140,E08000032,Bradford,LA,E12000003,Yorkshire and The Humber,Other England
+141,E08000033,Calderdale,LA,E12000003,Yorkshire and The Humber,Other England
+142,E08000017,Doncaster,LA,E12000003,Yorkshire and The Humber,Other England
+143,E06000011,East Riding of Yorkshire,LA,E12000003,Yorkshire and The Humber,Other England
+144,E06000010,"Kingston upon Hull, City of",LA,E12000003,Yorkshire and The Humber,Other England
+145,E08000034,Kirklees,LA,E12000003,Yorkshire and The Humber,Other England
+146,E08000035,Leeds,LA,E12000003,Yorkshire and The Humber,Other England
+147,E06000012,North East Lincolnshire,LA,E12000003,Yorkshire and The Humber,Other England
+148,E06000013,North Lincolnshire,LA,E12000003,Yorkshire and The Humber,Other England
+149,E06000065,North Yorkshire,LA,E12000003,Yorkshire and The Humber,Other England
+150,E08000018,Rotherham,LA,E12000003,Yorkshire and The Humber,Other England
+151,E08000039,Sheffield,LA,E12000003,Yorkshire and The Humber,Other England
+152,E08000036,Wakefield,LA,E12000003,Yorkshire and The Humber,Other England
+153,E06000014,York,LA,E12000003,Yorkshire and The Humber,Other England
+154,E12000004,East Midlands,LARegion,E12000004,East Midlands,Region
+155,E12000006,East of England,LARegion,E12000006,East of England,Region
+156,E12000007,London,LARegion,E12000007,London,Region
+157,E12000001,North East,LARegion,E12000001,North East,Region
+158,E12000002,North West,LARegion,E12000002,North West,Region
+159,E12000008,South East,LARegion,E12000008,South East,Region
+160,E12000009,South West,LARegion,E12000009,South West,Region
+161,E12000005,West Midlands,LARegion,E12000005,West Midlands,Region
+162,E12000003,Yorkshire and The Humber,LARegion,E12000003,Yorkshire and The Humber,Region
+163,E92000001,England,National,E92000001,England,England

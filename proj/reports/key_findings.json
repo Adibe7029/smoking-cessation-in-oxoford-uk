@@ -1,0 +1,126 @@
+{
+  "quarterly": {
+    "annual_referred": 404953,
+    "annual_set_quit": 265502,
+    "annual_quit": 141062,
+    "annual_quit_rate": 53.1,
+    "q4_vs_q1": [
+      54.9,
+      51.4
+    ],
+    "q4_set_quit_uplift_vs_q1_3_avg_pct": 20.3,
+    "chi2_q4_vs_rest_p": 1.1878794629727566e-29
+  },
+  "segments": {
+    "male_vs_female": {
+      "male": 54.6,
+      "female": 51.8,
+      "p": 5.910241182004917e-45
+    },
+    "age_gap_60plus_vs_18_34_pp": 6.7,
+    "best_medication": [
+      "Varenicline only",
+      58.480131093814016
+    ],
+    "worst_medication_recorded": [
+      "Treatment option not recorded",
+      38.148690418090126
+    ],
+    "no_medication_rate": 43.6,
+    "unemployed_rate": 47.8,
+    "managerial_rate": 56.2,
+    "national_rate": 53.1,
+    "pharmacotherapy_homogeneity_p": 0.0
+  },
+  "regions": {
+    "highest_quit_rate": [
+      "Yorkshire and The Humber",
+      61.80922210489265
+    ],
+    "lowest_quit_rate": [
+      "South West",
+      46.415368137373456
+    ],
+    "cheapest_cpq": [
+      "East of England",
+      621.7696249708829
+    ],
+    "dearest_cpq": [
+      "East Midlands",
+      929.8881433742386
+    ]
+  },
+  "funnel": {
+    "Within limits": 128,
+    "Above 95% limit": 11,
+    "Below 95% limit": 6,
+    "Below 99.8% limit": 4,
+    "Above 99.8% limit": 3,
+    "n_las": 152,
+    "overdispersion_phi": 24.92,
+    "top3_above": [
+      [
+        "Somerset",
+        69.92
+      ],
+      [
+        "Sheffield",
+        67.81
+      ],
+      [
+        "Wakefield",
+        77.94
+      ]
+    ],
+    "bottom3_below": [
+      [
+        "Bristol, City of",
+        25.94
+      ],
+      [
+        "Portsmouth",
+        29.51
+      ],
+      [
+        "Trafford",
+        17.79
+      ]
+    ]
+  },
+  "finance": {
+    "n_las_with_spend": 147,
+    "n_las_zero_spend": 6,
+    "national_spend": 107672906.0,
+    "median_cpq": 845.0,
+    "p10_p90_cpq": [
+      357.0,
+      1467.0
+    ],
+    "elasticity": 0.608,
+    "elasticity_ci": [
+      0.461,
+      0.754
+    ],
+    "r2": 0.504,
+    "corr_cpq_quit_rate": -0.2,
+    "pct_la_overspent": 41.2,
+    "mix_pct": {
+      "spend_delivery": 72.4,
+      "spend_aids": 19.9,
+      "spend_other": 7.7
+    },
+    "quadrants": {
+      "High quit rate / low cost": 43,
+      "Low quit rate / high cost": 42,
+      "Low quit rate / low cost": 31,
+      "High quit rate / high cost": 31
+    }
+  },
+  "quality": {
+    "co_validation_england": 22.6,
+    "co_validation_la_range": [
+      0.0,
+      82.2
+    ]
+  }
+}

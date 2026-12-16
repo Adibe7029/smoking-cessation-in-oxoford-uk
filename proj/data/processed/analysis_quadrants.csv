@@ -1,0 +1,148 @@
+org_name,region_name,set_quit_date,quit,quit_rate_pct,spend_total,cost_per_quitter,quadrant
+Hartlepool,North East,633.0,264.0,41.71,193409.0,732.61,Low quit rate / low cost
+Middlesbrough,North East,1018.0,588.0,57.76,485304.0,825.35,High quit rate / low cost
+Redcar and Cleveland,North East,521.0,345.0,66.22,380129.0,1101.82,High quit rate / high cost
+Stockton-on-Tees,North East,1061.0,450.0,42.41,564849.0,1255.22,Low quit rate / high cost
+Darlington,North East,527.0,296.0,56.17,164580.0,556.01,High quit rate / low cost
+Halton,North West,936.0,528.0,56.41,353900.0,670.27,High quit rate / low cost
+Warrington,North West,963.0,743.0,77.15,375763.0,505.74,High quit rate / low cost
+Blackburn with Darwen,North West,666.0,315.0,47.3,387561.0,1230.35,Low quit rate / high cost
+Blackpool,North West,914.0,532.0,58.21,684734.0,1287.09,High quit rate / high cost
+"Kingston upon Hull, City of",Yorkshire and The Humber,2170.0,1030.0,47.47,914944.0,888.3,Low quit rate / high cost
+East Riding of Yorkshire,Yorkshire and The Humber,933.0,405.0,43.41,760820.0,1878.57,Low quit rate / high cost
+North East Lincolnshire,Yorkshire and The Humber,560.0,358.0,63.93,359756.0,1004.91,High quit rate / high cost
+North Lincolnshire,Yorkshire and The Humber,896.0,411.0,45.87,290004.0,705.61,Low quit rate / low cost
+York,Yorkshire and The Humber,515.0,284.0,55.15,448200.0,1578.17,High quit rate / high cost
+Derby,East Midlands,1457.0,810.0,55.59,476999.0,588.89,High quit rate / low cost
+Leicester,East Midlands,1730.0,927.0,53.58,1038995.0,1120.81,High quit rate / high cost
+Rutland,East Midlands,111.0,63.0,56.76,65961.0,1047.0,High quit rate / high cost
+Nottingham,East Midlands,1916.0,907.0,47.34,1206032.0,1329.69,Low quit rate / high cost
+"Herefordshire, County of",West Midlands,620.0,367.0,59.19,73073.0,199.11,High quit rate / low cost
+Telford and Wrekin,West Midlands,444.0,226.0,50.9,538143.0,2381.16,Low quit rate / high cost
+Stoke-on-Trent,West Midlands,1307.0,822.0,62.89,323506.0,393.56,High quit rate / low cost
+Bath and North East Somerset,South West,743.0,397.0,53.43,564079.0,1420.85,High quit rate / high cost
+"Bristol, City of",South West,4943.0,1282.0,25.94,446146.0,348.01,Low quit rate / low cost
+North Somerset,South West,765.0,477.0,62.35,394914.0,827.91,High quit rate / low cost
+South Gloucestershire,South West,1124.0,372.0,33.1,183539.0,493.38,Low quit rate / low cost
+Plymouth,South West,1481.0,698.0,47.13,1073171.0,1537.49,Low quit rate / high cost
+Torbay,South West,767.0,407.0,53.06,262726.0,645.52,High quit rate / low cost
+Swindon,South West,1230.0,380.0,30.89,233580.0,614.68,Low quit rate / low cost
+Peterborough,East of England,1112.0,590.0,53.06,184737.0,313.11,High quit rate / low cost
+Luton,East of England,1683.0,809.0,48.07,283181.0,350.04,Low quit rate / low cost
+Southend-on-Sea,East of England,1069.0,436.0,40.79,342162.0,784.78,Low quit rate / low cost
+Thurrock,East of England,1115.0,598.0,53.63,474686.0,793.79,High quit rate / low cost
+Medway,South East,1440.0,753.0,52.29,858241.0,1139.76,Low quit rate / high cost
+Bracknell Forest,South East,1006.0,601.0,59.74,108000.0,179.7,High quit rate / low cost
+West Berkshire,South East,807.0,490.0,60.72,227332.0,463.94,High quit rate / low cost
+Reading,South East,905.0,532.0,58.78,224317.0,421.65,High quit rate / low cost
+Slough,South East,1604.0,855.0,53.3,245000.0,286.55,High quit rate / low cost
+Windsor and Maidenhead,South East,803.0,460.0,57.29,208003.0,452.18,High quit rate / low cost
+Wokingham,South East,701.0,456.0,65.05,194090.0,425.64,High quit rate / low cost
+Milton Keynes,South East,1165.0,520.0,44.64,525321.0,1010.23,Low quit rate / high cost
+Brighton and Hove,South East,891.0,340.0,38.16,597361.0,1756.94,Low quit rate / high cost
+Portsmouth,South East,2101.0,620.0,29.51,915380.0,1476.42,Low quit rate / high cost
+Southampton,South East,2213.0,1039.0,46.95,731839.0,704.37,Low quit rate / low cost
+Isle of Wight,South East,895.0,410.0,45.81,191429.0,466.9,Low quit rate / low cost
+County Durham,North East,4446.0,2588.0,58.21,2327731.0,899.43,High quit rate / high cost
+Cheshire East,North West,1699.0,942.0,55.44,831064.0,882.23,High quit rate / high cost
+Cheshire West and Chester,North West,1083.0,669.0,61.77,803502.0,1201.05,High quit rate / high cost
+Shropshire,West Midlands,663.0,284.0,42.84,383869.0,1351.65,Low quit rate / high cost
+Cornwall,South West,3784.0,1903.0,50.29,1277304.0,671.21,Low quit rate / low cost
+Wiltshire,South West,2587.0,1109.0,42.87,892299.0,804.6,Low quit rate / low cost
+Bedford,East of England,822.0,366.0,44.53,338348.0,924.45,Low quit rate / high cost
+Central Bedfordshire,East of England,927.0,422.0,45.52,470553.0,1115.05,Low quit rate / high cost
+Northumberland,North East,1106.0,595.0,53.8,610828.0,1026.6,High quit rate / high cost
+"Bournemouth, Christchurch and Poole",South West,1681.0,753.0,44.79,872878.0,1159.2,Low quit rate / high cost
+Dorset,South West,1400.0,634.0,45.29,742813.0,1171.63,Low quit rate / high cost
+Buckinghamshire,South East,2435.0,1274.0,52.32,530031.0,416.04,Low quit rate / low cost
+North Northamptonshire,East Midlands,1550.0,984.0,63.48,290595.0,295.32,High quit rate / low cost
+West Northamptonshire,East Midlands,1845.0,1017.0,55.12,859808.0,845.44,High quit rate / low cost
+Cumberland,North West,898.0,392.0,43.65,194138.0,495.25,Low quit rate / low cost
+Westmorland and Furness,North West,525.0,243.0,46.29,141642.0,582.89,Low quit rate / low cost
+North Yorkshire,Yorkshire and The Humber,1198.0,857.0,71.54,808742.0,943.69,High quit rate / high cost
+Somerset,South West,2387.0,1669.0,69.92,1404549.0,841.55,High quit rate / low cost
+Bolton,North West,1460.0,796.0,54.52,639336.0,803.19,High quit rate / low cost
+Bury,North West,620.0,259.0,41.77,360710.0,1392.7,Low quit rate / high cost
+Manchester,North West,2027.0,964.0,47.56,1565146.0,1623.6,Low quit rate / high cost
+Oldham,North West,1045.0,504.0,48.23,672748.0,1334.82,Low quit rate / high cost
+Rochdale,North West,932.0,464.0,49.79,679941.0,1465.39,Low quit rate / high cost
+Salford,North West,1822.0,666.0,36.55,946018.0,1420.45,Low quit rate / high cost
+Stockport,North West,1162.0,649.0,55.85,809577.0,1247.42,High quit rate / high cost
+Tameside,North West,874.0,476.0,54.46,122023.0,256.35,High quit rate / low cost
+Trafford,North West,849.0,151.0,17.79,308999.0,2046.35,Low quit rate / high cost
+Wigan,North West,959.0,614.0,64.03,810101.0,1319.38,High quit rate / high cost
+Knowsley,North West,1495.0,950.0,63.55,645506.0,679.48,High quit rate / low cost
+Liverpool,North West,3688.0,2349.0,63.69,857420.0,365.01,High quit rate / low cost
+St. Helens,North West,846.0,478.0,56.5,391772.0,819.61,High quit rate / low cost
+Sefton,North West,1342.0,709.0,52.83,615690.0,868.39,Low quit rate / high cost
+Wirral,North West,2348.0,1144.0,48.72,1023362.0,894.55,Low quit rate / high cost
+Rotherham,Yorkshire and The Humber,1754.0,1212.0,69.1,800948.0,660.85,High quit rate / low cost
+Newcastle upon Tyne,North East,1628.0,1009.0,61.98,628155.0,622.55,High quit rate / low cost
+North Tyneside,North East,1283.0,468.0,36.48,402857.0,860.81,Low quit rate / high cost
+South Tyneside,North East,1315.0,703.0,53.46,357386.0,508.37,High quit rate / low cost
+Sunderland,North East,2108.0,1207.0,57.26,883474.0,731.96,High quit rate / low cost
+Birmingham,West Midlands,6263.0,2775.0,44.31,449720.0,162.06,Low quit rate / low cost
+Coventry,West Midlands,2165.0,1189.0,54.92,1076412.0,905.31,High quit rate / high cost
+Dudley,West Midlands,988.0,583.0,59.01,901799.0,1546.83,High quit rate / high cost
+Sandwell,West Midlands,1455.0,962.0,66.12,823315.0,855.84,High quit rate / high cost
+Solihull,West Midlands,638.0,290.0,45.45,648808.0,2237.27,Low quit rate / high cost
+Walsall,West Midlands,1466.0,824.0,56.21,241810.0,293.46,High quit rate / low cost
+Wolverhampton,West Midlands,649.0,304.0,46.84,369416.0,1215.18,Low quit rate / high cost
+Bradford,Yorkshire and The Humber,2297.0,1256.0,54.68,438768.0,349.34,High quit rate / low cost
+Calderdale,Yorkshire and The Humber,997.0,708.0,71.01,747963.0,1056.44,High quit rate / high cost
+Kirklees,Yorkshire and The Humber,1041.0,536.0,51.49,33070.0,61.7,Low quit rate / low cost
+Leeds,Yorkshire and The Humber,2415.0,1487.0,61.57,1638205.0,1101.68,High quit rate / high cost
+Wakefield,Yorkshire and The Humber,1550.0,1208.0,77.94,1423960.0,1178.77,High quit rate / high cost
+Gateshead,North East,2469.0,1150.0,46.58,74631.0,64.9,Low quit rate / low cost
+City of London,London,130.0,62.0,47.69,78934.0,1273.13,Low quit rate / high cost
+Barking and Dagenham,London,1096.0,601.0,54.84,376543.0,626.53,High quit rate / low cost
+Barnet,London,1700.0,855.0,50.29,682470.0,798.21,Low quit rate / low cost
+Bexley,London,1012.0,546.0,53.95,514187.0,941.73,High quit rate / high cost
+Brent,London,414.0,189.0,45.65,103558.0,547.93,Low quit rate / low cost
+Bromley,London,913.0,497.0,54.44,544032.0,1094.63,High quit rate / high cost
+Camden,London,1621.0,911.0,56.2,816018.0,895.74,High quit rate / high cost
+Ealing,London,1038.0,525.0,50.58,463000.0,881.9,Low quit rate / high cost
+Enfield,London,1063.0,464.0,43.65,315000.0,678.88,Low quit rate / low cost
+Greenwich,London,1516.0,797.0,52.57,377442.0,473.58,Low quit rate / low cost
+Hackney,London,1997.0,941.0,47.12,647752.0,688.37,Low quit rate / low cost
+Hammersmith and Fulham,London,877.0,581.0,66.25,95320.0,164.06,High quit rate / low cost
+Haringey,London,1391.0,900.0,64.7,594306.0,660.34,High quit rate / low cost
+Harrow,London,712.0,319.0,44.8,267772.0,839.41,Low quit rate / low cost
+Havering,London,1027.0,411.0,40.02,351511.0,855.26,Low quit rate / high cost
+Hillingdon,London,1161.0,609.0,52.45,421147.0,691.54,Low quit rate / low cost
+Hounslow,London,1847.0,937.0,50.73,860750.0,918.62,Low quit rate / high cost
+Islington,London,1813.0,1043.0,57.53,982146.0,941.65,High quit rate / high cost
+Kensington and Chelsea,London,724.0,360.0,49.72,732825.0,2035.62,Low quit rate / high cost
+Kingston upon Thames,London,709.0,342.0,48.24,240000.0,701.75,Low quit rate / low cost
+Lambeth,London,1274.0,690.0,54.16,1013561.0,1468.93,High quit rate / high cost
+Lewisham,London,2088.0,1067.0,51.1,1028522.0,963.94,Low quit rate / high cost
+Merton,London,510.0,251.0,49.22,289119.0,1151.87,Low quit rate / high cost
+Newham,London,1533.0,776.0,50.62,497322.0,640.88,Low quit rate / low cost
+Redbridge,London,1401.0,647.0,46.18,689861.0,1066.25,Low quit rate / high cost
+Richmond upon Thames,London,350.0,184.0,52.57,76943.0,418.17,Low quit rate / low cost
+Southwark,London,1461.0,814.0,55.72,569741.0,699.93,High quit rate / low cost
+Sutton,London,613.0,284.0,46.33,202279.0,712.25,Low quit rate / low cost
+Tower Hamlets,London,3526.0,1914.0,54.28,746092.0,389.81,High quit rate / low cost
+Waltham Forest,London,952.0,484.0,50.84,453526.0,937.04,Low quit rate / high cost
+Wandsworth,London,1121.0,554.0,49.42,117539.0,212.16,Low quit rate / low cost
+Westminster,London,1091.0,552.0,50.6,891711.0,1615.42,Low quit rate / high cost
+Cambridgeshire,East of England,2692.0,1231.0,45.73,1940655.0,1576.49,Low quit rate / high cost
+Derbyshire,East Midlands,3605.0,2289.0,63.5,2826923.0,1235.0,High quit rate / high cost
+Devon,South West,4135.0,2344.0,56.69,2160123.0,921.55,High quit rate / high cost
+East Sussex,South East,2602.0,1511.0,58.07,888382.0,587.94,High quit rate / low cost
+Essex,East of England,9383.0,5459.0,58.18,1973493.0,361.51,High quit rate / low cost
+Gloucestershire,South West,1916.0,1009.0,52.66,1162991.0,1152.62,Low quit rate / high cost
+Hampshire,South East,5247.0,2811.0,53.57,2145123.0,763.12,High quit rate / low cost
+Hertfordshire,East of England,6166.0,3084.0,50.02,1134713.0,367.94,Low quit rate / low cost
+Kent,South East,7079.0,3896.0,55.04,4480243.0,1149.96,High quit rate / high cost
+Lancashire,North West,4995.0,2697.0,53.99,2226841.0,825.67,High quit rate / low cost
+Leicestershire,East Midlands,1796.0,1223.0,68.1,1336819.0,1093.07,High quit rate / high cost
+Lincolnshire,East Midlands,5167.0,3107.0,60.13,2430711.0,782.33,High quit rate / low cost
+Norfolk,East of England,2948.0,1549.0,52.54,1816567.0,1172.74,Low quit rate / high cost
+Oxfordshire,South East,1876.0,1082.0,57.68,1130262.0,1044.6,High quit rate / high cost
+Staffordshire,West Midlands,4530.0,2631.0,58.08,1543832.0,586.79,High quit rate / low cost
+Suffolk,East of England,6023.0,2628.0,43.63,1717933.0,653.7,Low quit rate / low cost
+Surrey,South East,3228.0,1896.0,58.74,1283464.0,676.93,High quit rate / low cost
+Warwickshire,West Midlands,2031.0,1151.0,56.67,1217150.0,1057.47,High quit rate / high cost
+West Sussex,South East,3728.0,1803.0,48.36,1556760.0,863.43,Low quit rate / high cost
+Worcestershire,West Midlands,804.0,425.0,52.86,933356.0,2196.13,Low quit rate / high cost

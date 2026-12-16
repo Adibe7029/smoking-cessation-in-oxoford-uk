@@ -1,0 +1,83 @@
+category_key,category_type,category
+1,Age band,18-34
+2,Age band,35-44
+3,Age band,45-59
+4,Age band,60 and over
+5,Age band,All ages
+6,Age band,Under 18
+7,Eligibility to free prescriptions,Eligibility to receive free prescriptions
+8,Ethnicity,African
+9,Ethnicity,Any other Asian
+10,Ethnicity,Any other Black
+11,Ethnicity,Any other White
+12,Ethnicity,Any other ethnic
+13,Ethnicity,Any other mixed
+14,Ethnicity,Bangladeshi
+15,Ethnicity,Caribbean
+16,Ethnicity,Chinese
+17,Ethnicity,Indian
+18,Ethnicity,Not stated
+19,Ethnicity,Pakistani
+20,Ethnicity,White British
+21,Ethnicity,White Irish
+22,Ethnicity,White and Asian
+23,Ethnicity,White and Black African
+24,Ethnicity,White and Black Caribbean
+25,Ethnicity grouped,Asian or Asian British
+26,Ethnicity grouped,Black or Black British
+27,Ethnicity grouped,Mixed
+28,Ethnicity grouped,Not stated
+29,Ethnicity grouped,Other ethnic group
+30,Ethnicity grouped,White
+31,Intervention setting,Children's centre
+32,Intervention setting,Community
+33,Intervention setting,Community psychiatric
+34,Intervention setting,Dental
+35,Intervention setting,General practice
+36,Intervention setting,Hospital
+37,Intervention setting,Maternity
+38,Intervention setting,Military base
+39,Intervention setting,Other
+40,Intervention setting,Pharmacy
+41,Intervention setting,Prison
+42,Intervention setting,Psychiatric hospital
+43,Intervention setting,School
+44,Intervention setting,Workplace
+45,Intervention type,Combination in-person & remote multi-session
+46,Intervention type,Combination one-to-one & mobile application multi-session
+47,Intervention type,Digital support by mobile application
+48,Intervention type,Group support in person
+49,Intervention type,Group support via remote video link/online
+50,Intervention type,One-to-one support in person
+51,Intervention type,Other
+52,Intervention type,Remote video link/online
+53,Intervention type,Telephone support
+54,Pharmacotherapy received,Bupropion only
+55,Pharmacotherapy received,Combination of licensed NRTs concurrently
+56,Pharmacotherapy received,Cytisine only
+57,Pharmacotherapy received,Did not use any licensed medication or unlicensed NRT
+58,Pharmacotherapy received,NRT and nicotine vapes at the same time
+59,Pharmacotherapy received,Nicotine vapes only
+60,Pharmacotherapy received,Other NRTs e.g. non-tobacco nictotine pouches
+61,Pharmacotherapy received,Other stop smoking aid
+62,Pharmacotherapy received,Single NRT only
+63,Pharmacotherapy received,Treatment option not recorded
+64,Pharmacotherapy received,Varenicline only
+65,Pregnant women,Pregnant
+66,Sexual orientation,Bisexual
+67,Sexual orientation,Gay or lesbian
+68,Sexual orientation,Heterosexual or straight
+69,Sexual orientation,Not stated
+70,Sexual orientation,Not sure
+71,Sexual orientation,Other
+72,Socio-economic classification,Full time students
+73,Socio-economic classification,Home carers (unpaid)
+74,Socio-economic classification,Intermediate occupations
+75,Socio-economic classification,Managerial and professional occupations
+76,Socio-economic classification,Never worked or unemployed for over 1 year
+77,Socio-economic classification,Prisoners
+78,Socio-economic classification,Retired
+79,Socio-economic classification,Routine and manual occupations
+80,Socio-economic classification,Sick/disabled and unable to return to work
+81,Socio-economic classification,Unable to code
+82,Swap to stop,Swap to stop
