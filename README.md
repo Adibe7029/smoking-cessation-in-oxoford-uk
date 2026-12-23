@@ -1,15 +1,7 @@
 # Power BI build guide: Smoking cessation in Oxford, UK
 
-**What you will build:** a 5-page report (plus 1 tooltip page) that answers *"How are stop smoking services performing in
-Oxford, how does that compare with its neighbours and England, and can we trust the data?"*
 
-> **Honest status.** A `.pbix` can only be authored in Power BI Desktop (Windows), so this repo ships everything you need
-> to build it exactly, not the binary: model, 60+ DAX measures (`measures.dax`), Power Query (`power_query.m`), theme
-> (`theme.json`) and this click-by-click guide. The DAX was written against this model but **not executed in Desktop**;
-> section 4 lists the value every key measure must return (taken from the tested MySQL queries and Python), so you can
-> prove each one as you build it. Fix any mismatch before building visuals.
-
-**"Oxford" in this data = Oxfordshire** (county, code `E10000025`). The publication reports upper-tier authorities, so Oxford city
+**"Oxford" in this data = Oxfordshire** (county, code `E10000025`). This reports upper-tier authorities, so Oxford city
 is not shown separately. Say this on page 1. "Bordering authorities" = the 8 authorities that share a boundary with Oxfordshire
 (Buckinghamshire, West Berkshire, Reading, Wokingham, Swindon, Gloucestershire, Warwickshire, West Northamptonshire).
 
@@ -106,7 +98,7 @@ Create a temporary page with a **Card** or **Table** per row; each must match.
 | Measure                                          | Expected                                              |
 | ------------------------------------------------ | ----------------------------------------------------- |
 | Referred / Set Quit Date / Quitters              | 3,129 / 1,876 / 1,082                                 |
-| Quit Rate                                        | 57.7% (Python/SQL: 57.68%)                            |
+| Quit Rate                                        | 57.7% (/SQL: 57.68%)                            |
 | Conversion Rate                                  | 60.0%                                                 |
 | CO Validation Rate                               | 16.5%                                                 |
 | Total Spend / Allocation                         | £1,130,262 / £1,152,929 (Spend vs Allocation 98.0%) |
@@ -236,26 +228,5 @@ Add a **Slicer** (Tile) on `dim_category[category_type]` (single select) and a *
 | 4 | **Text box** | Caveats: one-way breakdowns (cannot adjust for each other); small numbers; Oxfordshire has 117 people with ethnicity "Not stated" (3 quitters), 127 with no medication recorded (8.7% quit) and 99 "Unable to code" (5.1% quit), all treated as **recording artefacts**, excluded from comparison charts; Q2 duplicates Q1; "Oxford" = Oxfordshire; association not causation |
 | 5 | **Table**    | Source symbols: `:` not available, `*` suppressed, `z` not applicable (all stored as null)                                                                                                                                                                                                                                                                                    |
 
-### Tooltip page "Quarter trend tip"
 
-New page > Format > Page size **Tooltip**; Page information > **Allow use as tooltip**. Add a small line chart (`quarter_label`, `Quit Rate`) with Oxfordshire vs England. On pages 2 and 3, set the league and category charts to Tooltip > Type: Report page > this page.
 
-### Navigation and bookmarks
-
-- Insert > Buttons > **Navigator > Page navigator** across the top of every page (pages 1-5), active page maroon.
-- Bookmarks: *Basis As published* and *Basis Exclude Q2* (View > Bookmarks, with the `Data Basis` slicer set each way; set bookmark to affect **Data** only). Bind the two cards on page 5 to these via two buttons.
-
-## 7. Quality checklist before you screenshot
-
-- [ ] Every number in section 4 matches (a mismatch means a filter or relationship error, fix it first).
-- [ ] No visual shows 0 for a suppressed value (should be blank).
-- [ ] Oxfordshire is maroon everywhere; England blue; legend present where colour is used.
-- [ ] Alt text on all visuals; tab order sensible; keyboard focus order top-left to bottom-right.
-- [ ] Page 1 can be understood in five seconds; page titles say the finding.
-- [ ] Performance Analyzer (View > Performance analyzer) shows every visual under ~500 ms.
-
-## 8. Publish
-
-1. Save `Smoking_cessation_in_Oxford_UK.pbix`; File > Export > **PDF** for a static copy.
-2. Screenshot each page to `reports/powerbi/` (1280x720) and reference them in the README.
-3. Publish to Power BI Service > My workspace. Use **Publish to web** only if you are happy for the (public, aggregated) data to be visible.
