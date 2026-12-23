@@ -39,7 +39,7 @@ All numbers are in `reports/oxford_findings.json`; the MySQL queries in `sql/05_
 | **Python**   | Cleaning and reconciliation, star schema, peer groups, Wilson confidence intervals, two-proportion tests, overdispersed funnel plot, Oxfordshire benchmarking and charts, MySQL loader                                                                                                                                                                            | `python/`                                                          |
 | **MySQL**    | Star schema with keys and constraints, reporting views, 11 Oxfordshire queries (CTEs, window functions, correlated ranks, pivots, z-tests, data-quality checks) and 10 England benchmark queries                                                                                                                                                                  | `sql/`                                                             |
 | **Power BI** | Detailed build guide: model, ~65 DAX measures with expected values, Power Query, theme, 5 pages + tooltip with exact visual specs                                                                                                                                                                                                                                 | `powerbi/`                                                         |
-| **Excel**    | Formula-driven Oxfordshire dashboard (about 2,900 formulas, zero errors): KPI tiles with a switch to exclude the duplicated Q2, 7 charts incl. an adjustable funnel plot, benchmarks vs bordering authorities / South East / England, Wilson CIs and z-tests per segment, live data-quality checks. Built by a standalone script kept outside the Python pipeline | `excel/smoking_cessation_oxford.xlsx`, `excel/build_workbook.py` |
+| **Excel**    | Formula-driven Oxfordshire dashboard (about 2,900 formulas, zero errors): KPI tiles with a switch to exclude the duplicated Q2, 7 charts incl. an adjustable funnel plot, benchmarks vs bordering authorities / South East / England, Wilson CIs and z-tests per segment, live data-quality checks. Built by a standalone script kept outside the Python pipeline | `excel/smoking_cessation_oxford.xlsx` |
 
 ## Architecture
 
@@ -75,10 +75,7 @@ data/raw (2 CSVs)
 MySQL 8 is the target. `sql/01_schema.sql` uses `utf8mb4_0900_ai_ci`; on MariaDB replace it with `utf8mb4_general_ci` (that is how the SQL was tested, on MariaDB 10.11).
 Power BI is built from `powerbi/README_PowerBI.md`; section 4 lists the value every measure must return before you build visuals.
 
-## Next steps
-
-Add earlier years for trend analysis; join smoking prevalence and deprivation (IMD) for Oxfordshire districts to measure reach, not only quit rate; compare against statistical-neighbour authorities (CIPFA) instead of geographic neighbours; follow up the Q2 data issue with the data provider.
 
 ## Data
 
-Stop smoking services statistics for England, 2025-26 Q4 release (files supplied by the author). Check the publisher's licence (usually Open Government Licence) before redistributing the raw files.
+Stop smoking services statistics for England, 2025-26 Q4 release
